@@ -91,6 +91,30 @@ h1 {
   line-height: 1.7;
 }
 
+.btn-paypal {
+  display: inline-block;
+  background: #0070ba;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 700;
+  padding: 14px 28px;
+  border-radius: 999px;
+  margin-top: 24px;
+  transition: background 0.2s ease, transform 0.1s ease;
+}
+
+.btn-paypal:hover {
+  background: #005ea6;
+  transform: translateY(-1px);
+}
+
+.pay-note {
+  margin-top: 12px;
+  font-size: 12px;
+  color: #64748b;
+}
+
 .about {
   margin-top: 25px;
   text-align: left;
@@ -151,7 +175,7 @@ footer {
     <div class="number">0</div>
 
     <p class="small">
-      No contributions collected yet.
+      Updated manually as contributions are confirmed.
     </p>
 
     <hr style="border:0;border-top:1px solid #e5e7eb;margin:25px 0">
@@ -160,7 +184,20 @@ footer {
 
     <div class="number">$0.00</div>
 
-    <p class="small">USD · No payments are currently being accepted.</p>
+    <p class="small">USD · Voluntary $1.00 contributions via PayPal</p>
+
+    <a
+      href="https://www.paypal.me/Nancy4782/1USD"
+      target="_blank"
+      rel="noopener noreferrer"
+      class="btn-paypal"
+    >
+      Contribute $1 with PayPal
+    </a>
+
+    <p class="pay-note">
+      Opens PayPal in a new tab · Optional participation
+    </p>
   </div>
 
   <div class="card about">
@@ -169,11 +206,8 @@ footer {
     <p class="small">
       Operation $1 is an independent internet experiment
       exploring voluntary participation and collective action.
-
-      Participation is completely optional.
-
-      Any future fundraising purpose and use of funds
-      will be disclosed before contributions are enabled.
+      Participation is completely optional. Contributions are
+      currently accepted via PayPal.
     </p>
   </div>
 
